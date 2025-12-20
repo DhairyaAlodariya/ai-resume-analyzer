@@ -1,5 +1,7 @@
 # 🤖 AI Resume Analyzer
 
+https://ai-resume-analyzer-d3cljibhuftbdjae7f9g5j.streamlit.app
+
 An AI-powered Resume Analyzer that extracts skills from resumes and calculates a match score against a job description using **NLP & Machine Learning** techniques.
 
 ---
