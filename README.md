@@ -42,6 +42,8 @@ ai-resume-analyzer/
 │ └── skills.json
 └── .streamlit/
 └── config.toml
+<img width="1907" height="1031" alt="Screenshot 2025-12-20 184903" src="https://github.com/user-attachments/assets/f58fec0a-46b6-4a98-9a1b-57d11eebbbe8" />
+
 ## ▶️ How to Run the Project
 
 1. Clone the repository:
